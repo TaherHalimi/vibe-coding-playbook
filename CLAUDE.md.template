@@ -1,0 +1,23 @@
+# Project instructions
+
+## What this is
+<one paragraph: what the project does and who it is for>
+
+## Commands
+- Install: `<npm install>`
+- Test: `<npx hardhat test>`
+- Build: `<npm run build>`
+Run the tests and the build before saying a task is done.
+
+## Rules
+- Make the smallest change that fully solves the task. No extra features.
+- Every change that moves value or checks permissions gets a test.
+- Never read, print or commit `.env` files, private keys or RPC keys.
+- Show real command output. If something fails, say so and include the error.
+- Ask before: deleting files, changing dependencies, deploying, or publishing anything.
+
+## Style
+- <language and version, formatter, naming conventions>
+
+## Out of scope
+- <things the agent should not touch>
